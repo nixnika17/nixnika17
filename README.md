@@ -2,7 +2,7 @@
 
 <img src="assets/matrix.svg" width="100%" align="top" style="display:block" alt="Nix Vail" />
 <img src="assets/top.svg" width="100%" align="top" style="display:block" alt="Nix Vail" />
-<a href="https://github.com/nixnika17/MARFO"><img src="assets/project.svg" width="100%" align="top" style="display:block" alt="Currently working on https://github.com/nixnika17/MARFO" /></a>
+<a href="MARFO"><img src="assets/project.svg" width="100%" align="top" style="display:block" alt="Currently working on" /></a>
 <a href="https://github.com/nixnika17/ProstirBot"><img src="assets/project2.svg" width="100%" align="top" style="display:block" alt="Project" /></a>
 <img src="assets/wakatime.svg" width="100%" align="top" style="display:block" alt="WakaTime analytics" />
 <img src="assets/middle.svg" width="100%" align="top" style="display:block" alt="Stats and tech orbit" />
