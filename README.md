@@ -7,7 +7,7 @@
 <img src="assets/wakatime.svg" width="100%" align="top" style="display:block" alt="WakaTime analytics" />
 <img src="assets/middle.svg" width="100%" align="top" style="display:block" alt="Stats and tech orbit" />
 <a href="https://t.me/nikavaslnix"><img src="assets/telegram.svg" width="100%" align="top" style="display:block" alt="Telegram" /></a>
-<a href="mailto:vasilishenanika@gmail.com"><img src="assets/email.svg" width="100%" align="top" style="display:block" alt="Email" /></a>
+<a href="mailto:vasilishenanika@gmail.com"><img src="assets/email.svg" width="100%" align="top" style="display:block" alt="Email " /></a>
 <img src="assets/footer.svg" width="100%" align="top" style="display:block" alt="created to create" />
 
 </div>
